@@ -1,0 +1,19 @@
+# Large model files
+*.pth
+*.h5ad
+
+# Large image patches folder
+patches/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Data folder (raw data)
+Data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Results folder (too large)
+results/

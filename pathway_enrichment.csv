@@ -1,0 +1,41 @@
+cluster,pathway,gene_set,p_adj,score,genes
+0,Epithelial Mesenchymal Transition,KEGG_2021_Human,0.0,3427.44,COL1A1;COL1A2;MGP;FN1;MYL9;DCN
+0,Epithelial Mesenchymal Transition,MSigDB_Hallmark_2020,0.0,3427.44,COL1A1;COL1A2;MGP;FN1;MYL9;DCN
+0,Epithelial Mesenchymal Transition,GO_Biological_Process_2023,0.0,3427.44,COL1A1;COL1A2;MGP;FN1;MYL9;DCN
+0,Coagulation,MSigDB_Hallmark_2020,0.0089,225.89,VWF;FN1
+0,Coagulation,KEGG_2021_Human,0.0089,225.89,VWF;FN1
+1,Epithelial Mesenchymal Transition,GO_Biological_Process_2023,0.0,6600.96,COL1A1;COL1A2;IGFBP4;MGP;FN1;MYL9;DCN
+1,Epithelial Mesenchymal Transition,MSigDB_Hallmark_2020,0.0,6600.96,COL1A1;COL1A2;IGFBP4;MGP;FN1;MYL9;DCN
+1,Epithelial Mesenchymal Transition,KEGG_2021_Human,0.0,6600.96,COL1A1;COL1A2;IGFBP4;MGP;FN1;MYL9;DCN
+1,Coagulation,GO_Biological_Process_2023,0.0097,225.89,VWF;FN1
+1,Coagulation,KEGG_2021_Human,0.0097,225.89,VWF;FN1
+2,Interferon Gamma Response,MSigDB_Hallmark_2020,0.0006,391.62,CD74;METTL7B;HLA-DRB1
+2,Epithelial Mesenchymal Transition,MSigDB_Hallmark_2020,0.0006,391.62,POSTN;TNFRSF12A;MGP
+2,Epithelial Mesenchymal Transition,KEGG_2021_Human,0.0006,391.62,POSTN;TNFRSF12A;MGP
+2,Interferon Gamma Response,KEGG_2021_Human,0.0006,391.62,CD74;METTL7B;HLA-DRB1
+2,Epithelial Mesenchymal Transition,GO_Biological_Process_2023,0.0006,391.62,POSTN;TNFRSF12A;MGP
+3,Hypoxia,KEGG_2021_Human,0.0,3427.44,PGK1;ADM;ENO1;ENO2;GAPDH;VEGFA
+3,Hypoxia,MSigDB_Hallmark_2020,0.0,3427.44,PGK1;ADM;ENO1;ENO2;GAPDH;VEGFA
+3,Hypoxia,GO_Biological_Process_2023,0.0,3427.44,PGK1;ADM;ENO1;ENO2;GAPDH;VEGFA
+3,Glycolysis,KEGG_2021_Human,0.0,885.39,PGK1;ENO1;ENO2;VEGFA
+3,Glycolysis,MSigDB_Hallmark_2020,0.0,885.39,PGK1;ENO1;ENO2;VEGFA
+4,Cholesterol Homeostasis,KEGG_2021_Human,0.0001,1451.28,FABP5;LPL;CLU
+4,Cholesterol Homeostasis,MSigDB_Hallmark_2020,0.0001,1451.28,FABP5;LPL;CLU
+4,Cholesterol Homeostasis,GO_Biological_Process_2023,0.0001,1451.28,FABP5;LPL;CLU
+4,Angiogenesis,MSigDB_Hallmark_2020,0.0321,255.0,LPL
+4,Angiogenesis,GO_Biological_Process_2023,0.0321,255.0,LPL
+5,Wnt-beta Catenin Signaling,KEGG_2021_Human,0.0436,209.35,DKK1
+5,Wnt-beta Catenin Signaling,MSigDB_Hallmark_2020,0.0436,209.35,DKK1
+5,Wnt-beta Catenin Signaling,GO_Biological_Process_2023,0.0436,209.35,DKK1
+5,Apical Surface,GO_Biological_Process_2023,0.0436,197.22,SRPX
+5,Apical Surface,MSigDB_Hallmark_2020,0.0436,197.22,SRPX
+6,Epithelial Mesenchymal Transition,GO_Biological_Process_2023,0.0008,391.62,GJA1;SERPINE2;ITGAV
+6,Epithelial Mesenchymal Transition,KEGG_2021_Human,0.0008,391.62,GJA1;SERPINE2;ITGAV
+6,Epithelial Mesenchymal Transition,MSigDB_Hallmark_2020,0.0008,391.62,GJA1;SERPINE2;ITGAV
+6,Angiogenesis,KEGG_2021_Human,0.0417,255.0,ITGAV
+6,Angiogenesis,GO_Biological_Process_2023,0.0417,255.0,ITGAV
+8,TNF-alpha Signaling via NF-kB,GO_Biological_Process_2023,0.0009,391.62,PPP1R15A;CCN1;EIF1
+8,Hypoxia,GO_Biological_Process_2023,0.0009,391.62,PPP1R15A;PLIN2;CCN1
+8,TNF-alpha Signaling via NF-kB,MSigDB_Hallmark_2020,0.0009,391.62,PPP1R15A;CCN1;EIF1
+8,Hypoxia,MSigDB_Hallmark_2020,0.0009,391.62,PPP1R15A;PLIN2;CCN1
+8,TNF-alpha Signaling via NF-kB,KEGG_2021_Human,0.0009,391.62,PPP1R15A;CCN1;EIF1

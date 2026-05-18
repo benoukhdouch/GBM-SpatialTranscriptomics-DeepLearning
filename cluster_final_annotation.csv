@@ -1,0 +1,11 @@
+cluster,top_genes,matched_markers,biological_label,f1_score
+0,"APOD, APOE, MGP, COL1A1, MALAT1","APOD (Perivascular/Lipid), APOE (Perivascular/Lipid), MGP (ECM/Stromal), COL1A1 (ECM/Stromal), MALAT1 (lncRNA/Tumor)",ECM/Stromal,0.81
+1,"MGP, DCN, FN1, IGFBP4, VWF","MGP (ECM/Stromal), DCN (ECM/Stromal), FN1 (ECM/Invasion), IGFBP4 (ECM/Stromal), VWF (Vascular/Endothelial)",ECM/Stromal,0.72
+2,"CD63, METTL7B, CD74, POSTN, SLC20A1","CD63 (Immune/Lysosomal), METTL7B (Immune/Metabolic), CD74 (Immune/MHC-II), POSTN (ECM/Invasion), SLC20A1 (Immune/Metabolic)",Immune/Metabolic,0.61
+3,"MT1X, GAPDH, VEGFA, PGK1, IGFBP5","MT1X (Metal/Stress Response), GAPDH (Glycolysis), VEGFA (Angiogenesis), PGK1 (Hypoxia/Glycolysis), IGFBP5 (ECM/Stromal)",Metal/Stress Response,0.62
+4,"MT3, S100B, SLN, PTN, CLU","MT3 (Neural/Brain-specific), S100B (Astrocyte), PTN (Neural/GBM Growth), CLU (Neural/Survival), FABP5 (Lipid/Metabolic)",Neural/Brain-specific,0.74
+5,"MT-ND3, DKK1, HBA2, SRPX, HBB","MT-ND3 (Mitochondrial/Metabolic), DKK1 (Wnt/Hypoxia), HBA2 (Hemorrhagic Necrosis), SRPX (Necrosis/Hypoxia), HBB (Hemorrhagic Necrosis)",Mitochondrial/Metabolic,0.79
+6,"FABP7, SCD5, GJA1, SLC1A3, ITGAV","FABP7 (Glial Stem Cell), SCD5 (Lipid Metabolism), GJA1 (Astrocyte/Gap junction), SLC1A3 (Astrocyte/Glutamate), ITGAV (Invasion/Integrin)",Glial Stem Cell,0.87
+7,"MT-ND2, ITM2C, VGF, SERPINA3, MT-CO3","MT-ND2 (Mitochondrial/Metabolic), ITM2C (Neural/Membrane), VGF (Neural/Neuropeptide), SERPINA3 (Reactive Astrocyte), MT-CO3 (Mitochondrial/Metabolic)",Mitochondrial/Metabolic,0.97
+8,"FTH1, CRYAB, GLUL, LGALS3, PLIN2","FTH1 (Iron/Stress Response), CRYAB (Heat Shock/Stress), GLUL (Astrocyte/Glutamine), LGALS3 (Mesenchymal/Immune), PLIN2 (Lipid/Stress)",Iron/Stress Response,0.85
+9,"TMSB10, ACTG1, TM4SF1, RPL35A, RPL17","TMSB10 (Proliferation), ACTG1 (Proliferation/Cytoskeleton), TM4SF1 (Tumor Invasion), RPL35A (Ribosomal/Proliferation), RPL17 (Ribosomal/Proliferation)",Ribosomal/Proliferation,0.95

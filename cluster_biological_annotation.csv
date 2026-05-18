@@ -1,0 +1,11 @@
+cluster,biological_label,known_markers,top_genes
+0,Vascular,VWF (Vascular),"APOD, APOE, MGP, COL1A1, MALAT1"
+1,Vascular,VWF (Vascular),"MGP, DCN, FN1, IGFBP4, VWF"
+2,Unknown,,"CD63, METTL7B, CD74, POSTN, SLC20A1"
+3,Angiogenesis,VEGFA (Angiogenesis),"MT1X, GAPDH, VEGFA, PGK1, IGFBP5"
+4,Astrocyte,S100B (Astrocyte),"MT3, S100B, SLN, PTN, CLU"
+5,Unknown,,"MT-ND3, DKK1, HBA2, SRPX, HBB"
+6,Unknown,,"FABP7, SCD5, GJA1, SLC1A3, ITGAV"
+7,Unknown,,"MT-ND2, ITM2C, VGF, SERPINA3, MT-CO3"
+8,Invasion,VIM (Invasion),"FTH1, CRYAB, GLUL, LGALS3, PLIN2"
+9,Unknown,,"TMSB10, ACTG1, TM4SF1, RPL35A, RPL17"

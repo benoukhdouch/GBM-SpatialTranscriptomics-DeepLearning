@@ -1,0 +1,11 @@
+Cluster,Biological Label,Top Marker Genes,Top Pathway,F1 Score,CNN Interpretation
+C0,ECM/Stromal,"APOD, APOE, MGP",Epithelial Mesenchymal Transition,0.81,High
+C1,ECM/Stromal,"MGP, DCN, FN1",Epithelial Mesenchymal Transition,0.72,Moderate
+C2,Immune/Metabolic,"CD63, METTL7B, CD74",Interferon Gamma Response,0.61,Low
+C3,Metal/Stress Response,"MT1X, GAPDH, VEGFA",Hypoxia,0.62,Low
+C4,Neural/Brain-specific,"MT3, S100B, SLN",Cholesterol Homeostasis,0.74,Moderate
+C5,Mitochondrial/Metabolic,"MT-ND3, DKK1, HBA2",Wnt-beta Catenin Signaling,0.79,Moderate
+C6,Glial Stem Cell,"FABP7, SCD5, GJA1",Epithelial Mesenchymal Transition,0.87,High
+C7,Mitochondrial/Metabolic,"MT-ND2, ITM2C, VGF",No significant pathway,0.97,High
+C8,Iron/Stress Response,"FTH1, CRYAB, GLUL",TNF-alpha Signaling via NF-kB,0.85,High
+C9,Ribosomal/Proliferation,"TMSB10, ACTG1, TM4SF1",No significant pathway,0.95,High
